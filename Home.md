@@ -17,7 +17,7 @@ La aplicación móvil funcionara en sistemas operativos Android.
 ### **Uso:** 
 El uso de la aplicación móvil es libre que podrá ser descargada de Play store  
 
-##  ** Requerimientos no funcionales**
+## **Requerimientos no funcionales**
 - El dispositivo debe tener conexión a internet para visualizar la información de la aplicación. 
 
 ### **Plataforma**
