@@ -9,10 +9,13 @@ Implementar una aplicación móvil para Android que muestre la temperatura, hume
 - El usuario puede acceder a esta aplicación desde cualquier lugar.
 - Al acceder a la aplicación podemos visualizar la temperatura, humedad y Luminosidad en tiempo real de la sede Ccoyahuacho.
 - Dara a conocer las recomendaciones de la prenda que debemos llevar puesta.
-- Podrá visualizar el tipo de bebida que debe tomarse (caliente, frió o tibio). 
+- Podrá visualizar el tipo de bebida que debe tomarse (caliente, frio o tibio). 
 
-### **Compatibilidad:** La aplicación móvil funcionara en sistemas operativos Android.
-### **Uso:** El uso de la aplicación móvil es libre que podrá ser descargada de Play store  
+### **Compatibilidad:** 
+La aplicación móvil funcionara en sistemas operativos Android.
+
+### **Uso:** 
+El uso de la aplicación móvil es libre que podrá ser descargada de Play store  
 
 ##  ** Requerimientos no funcionales**
 - El dispositivo debe tener conexión a internet para visualizar la información de la aplicación. 
