@@ -19,6 +19,7 @@ El uso de la aplicación móvil es libre que podrá ser descargada de Play store
 
 ## **Requerimientos no funcionales**
 - El dispositivo debe tener conexión a internet para visualizar la información de la aplicación. 
+- Los requerimientos se harán conforme a los diagramas de casos de uso y el diagrama de Gantt
 
 ### **Plataforma**
 La aplicación se desarrollará en la plataforma de Android.
