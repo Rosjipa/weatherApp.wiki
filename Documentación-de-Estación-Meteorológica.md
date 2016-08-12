@@ -159,5 +159,7 @@ El Hardware libre es una opción viable para construir instrumentos de naturalez
 El instrumento cuenta con un servidor que muestra los datos a través de un navegador de Internet, además la estación meteorológica también es capaz de enviar información a través de la red Internet, hacia el servidor externo que soporte la interacción con este tipo de dispositivos y cuente con el protocolo necesario para manejar los datos transmitidos. Específicamente, el instrumento envía los parámetros medidos hacia el sitio web climaunajma.esy.es.
 Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos, ya que continuamente aparecen nuevas opciones disponibles. Más aun, fabricantes y desarrolladores siempre buscan mantener la compatibilidad de los diferentes dispositivos, lo que minimizaría cualquier problema a la hora de planear una actualización del sistema.
 
+**Los Manuales de Desarrollador, Administrador y Usurio lo podemos encontrar en la siguientes direcciones**
+
 
 
