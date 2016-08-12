@@ -160,8 +160,10 @@ El instrumento cuenta con un servidor que muestra los datos a través de un nave
 Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos, ya que continuamente aparecen nuevas opciones disponibles. Más aun, fabricantes y desarrolladores siempre buscan mantener la compatibilidad de los diferentes dispositivos, lo que minimizaría cualquier problema a la hora de planear una actualización del sistema.
 
 ### Los Manuales de Desarrollador, Administrador y Usurio lo podemos encontrar en la siguientes direcciones:
-** Manual de Desarrollador y Administrador: https://drive.google.com/open?id=0B1WUGzAmRqnOWlZoUURCdlQyMUE
-** Manual de Usuario:https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc
+
+**Manual de Desarrollador y Administrador: https://drive.google.com/open?id=0B1WUGzAmRqnOWlZoUURCdlQyMUE**
+
+**Manual de Usuario:https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc**
 
 ### Generalidades del Proyecto
 **Integrantes:**
