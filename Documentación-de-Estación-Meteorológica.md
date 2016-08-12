@@ -163,7 +163,7 @@ Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos
 
 **Manual de Desarrollador y Administrador: https://drive.google.com/open?id=0B1WUGzAmRqnOWlZoUURCdlQyMUE**
 
-**Manual de Usuario:https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc**
+**Manual de Usuario: https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc**
 
 ### Generalidades del Proyecto
 **Integrantes:**
