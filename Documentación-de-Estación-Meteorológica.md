@@ -90,6 +90,7 @@ Se omite el pin 3, pues no se utiliza. Además, se coloca una resistencia pull u
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%205.png
 
 * Sensores de humedad relativa
+
 La humedad relativa es la relación entre la cantidad de vapor de agua contenido en el aire y la máxima cantidad que puede contener. Cuanto mayor es la temperatura, mayor es la capacidad del aire para absorber vapor de agua, por lo que esta capacidad depende directamente de la temperatura del aire. La humedad relativa se expresa en porcentaje, así, cuando la humedad relativa llega al 100% significa que el aire está saturado de agua.
 
 
