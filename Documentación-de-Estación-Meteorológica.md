@@ -132,15 +132,25 @@ No es necesario incluir ninguna librería extra, pero debe inicializarse dentro 
 Serial.begin(9600); 
 ### 1.4.6.	Sensores.
 El uso de las respectivas librerías facilita el proceso de obtención de datos en los dispositivos de salida digital. Para poder utilizar los dispositivos, primero se deben declarar las librerías al inicio del fichero.
+
 include "DHT.h";
+
 Luego hay que crear el objeto con el que se trabajaran las variables de cada dispositivo:
+
 define DHTTYPE DHT11
+
 define DHTPIN 2
+
 DHT dht(DHTPIN, DHTTYPE);
+
 En la parte del setup, estos objetos deben inicializarse:
+
 dht.begin();
+
 Finalmente, en el loop principal, basta con acceder a las funciones predefinidas de la librería para obtener los datos:
+
 t = dht.readTemperature();
+
 h = dht.readHumidity();
 
 ## CONCLUSIONES
