@@ -161,7 +161,7 @@ Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos
 
 **Los Manuales de Desarrollador, Administrador y Usurio lo podemos encontrar en la siguientes direcciones:**
 * Manual de Desarrollador y Administrador: https://drive.google.com/open?id=0B1WUGzAmRqnOWlZoUURCdlQyMUE
-* Manual de Usuario:
+* Manual de Usuario:https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc
 
 
 
