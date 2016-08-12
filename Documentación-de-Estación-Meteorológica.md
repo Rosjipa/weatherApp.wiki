@@ -78,6 +78,7 @@ La medición de temperatura y humedad es un aspecto muy utilizado en la industri
 El gran auge de la electrónica en la industria ha llevado al desarrollo de una gran cantidad de dispositivos como los sensores de temperatura y humedad los cuales se pueden encontrar desde los más básicos hasta los más complejos y costosos.
 Debido a los requisitos de este proyecto de ahora en adelante nos centraremos en tres tipos de sensores: transductores de temperatura, sensores de humedad relativa y sensores de nivel de agua.
 * Sensores de temperatura
+
 La temperatura es un parámetro termodinámico del estado de un sistema qué caracteriza el calor. Por tanto, el sensor de temperatura es un elemento que posibilitará medir la cantidad de calor que hay en un ambiente determinado.
 Los sensores de temperatura de contacto son el termopar, el RTD (Resistance Temperature Detector), el termistor y los basados en una unión semiconductora (sensores IC).
 El DHT11 es un sensor digital de temperatura y humedad, de bajo costo. Se utiliza un sensor de humedad capacitivo y un termistor para medir el aire circundante, y da una señal digital en el pin de datos (no hay pines de entrada analógica). Es bastante simple de usar, pero requiere sincronización cuidadosa para tomar datos. El único inconveniente de este sensor es que sólo se pueden obtener lecturas una vez cada 2 segundos. La figura muestra el esquema de conexión. Simplemente se conecta el primer pin de la izquierda al Vcc 3-5V, el segundo pin al pin de entrada de datos (En este caso, el pin 2 del Arduino) y el pin del extremo derecho a tierra.
@@ -87,6 +88,7 @@ El DHT11 es un sensor digital de temperatura y humedad, de bajo costo. Se utiliz
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%204.PNG
 Se omite el pin 3, pues no se utiliza. Además, se coloca una resistencia pull up de 10K entre VCC y el pin de datos.
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%205.png
+
 * Sensores de humedad relativa
 La humedad relativa es la relación entre la cantidad de vapor de agua contenido en el aire y la máxima cantidad que puede contener. Cuanto mayor es la temperatura, mayor es la capacidad del aire para absorber vapor de agua, por lo que esta capacidad depende directamente de la temperatura del aire. La humedad relativa se expresa en porcentaje, así, cuando la humedad relativa llega al 100% significa que el aire está saturado de agua.
 
@@ -122,17 +124,17 @@ Queda a discreción del programador si es necesario añadir otras funciones, per
 La mayoría de los dispositivos del instrumento utilizan algún protocolo de comunicación con el Arduino Uno, en lugar de conectarse y ser accesados directamente. Para realizar estos procesos, se utilizan las siguientes librerías:
 Librería spi.h.
 Para utilizar el bus SPI.
-#include <SPI.h>
+include <SPI.h>
 Después de la inclusión de la librería, las conexiones del bus se asignan automáticamente a los pines del Arduino Uno, el Shield Ethernet accede a estos pines a través del conector ICSP. 
 Bus serial
 No es necesario incluir ninguna librería extra, pero debe inicializarse dentro del setup, especificando el número del puerto y la velocidad a la que trabajará.
 Serial.begin(9600); 
 ### 1.4.6.	Sensores.
 El uso de las respectivas librerías facilita el proceso de obtención de datos en los dispositivos de salida digital. Para poder utilizar los dispositivos, primero se deben declarar las librerías al inicio del fichero.
-#include "DHT.h";
+include "DHT.h";
 Luego hay que crear el objeto con el que se trabajaran las variables de cada dispositivo:
-#define DHTTYPE DHT11
-#define DHTPIN 2
+define DHTTYPE DHT11
+define DHTPIN 2
 DHT dht(DHTPIN, DHTTYPE);
 En la parte del setup, estos objetos deben inicializarse:
 dht.begin();
