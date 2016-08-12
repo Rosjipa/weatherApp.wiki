@@ -164,11 +164,11 @@ Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos
 ** Manual de Usuario:https://drive.google.com/open?id=0B1WUGzAmRqnOX212X1hkSzladXc
 
 ### Generalidades del Proyecto:
-**Integrantes:
+**Integrantes:**
 
-* Jimenez Palomino, Rosmery Correo Electrónico: rosjipa2013@gmail.com
-* Vargas Ochoa, José Luis Correo Electrónico: josvarg2014@gmail.com
-* Ccasa Lazo, Yesica Correo Electrónico: yesicamariluz05@gmail.com
+* Jimenez Palomino, Rosmery   _Correo Electrónico: rosjipa2013@gmail.com_
+* Vargas Ochoa, José Luis   _Correo Electrónico: josvarg2014@gmail.com_
+* Ccasa Lazo, Yesica   _Correo Electrónico: yesicamariluz05@gmail.com_
 
 
 
