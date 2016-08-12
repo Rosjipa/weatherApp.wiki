@@ -53,3 +53,113 @@ Dentro de la gama de placas de Arduino, la versión UNO es la placa más vendida
 Su nombre hace referencia a la coincidencia de haber sido lanzada simultáneamente con la versión 1.0 del IDE de programación.
 (ver imagen)
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%201.png 
+Elementos de la placa Arduino Uno:
+https://github.com/Rosjipa/weatherApp/blob/master/imagen%202.png
+1.3.4.	Ethernet Shield
+El Ethernet Shield le permite a una placa Arduino conectarse a internet. Está basada en el chip Ethernet Wiznet W5100, que es capaz de usar los protocolos TCP y UDP. En modo Servidor soporta hasta cuatro clientes con conexiones simultáneas.
+Arduino usa los pines digitales 10, 11, 12, y 13 (SPI) para comunicarse con el W5100 en el Ethernet shield. Si se utilizan con este fin, estos pines no pueden ser utilizados para e/s genéricas.
+El shield provee un conector Ethernet estándar RJ45. También incluye LEDs que proveen información sobre la operación del módulo, estos son:
+	PWR: indica que el Arduino y el shield están alimentados.
+
+	RX: parpadea cuando el shield recibe datos.
+
+	TX: parpadea cuando el shield envía datos.
+
+El jumper soldado marcado como "INT" puede ser conectado para permitir a la placa Arduino recibir notificaciones de eventos por interrupción desde el W5100, pero esto no está soportado por la librería Ethernet. El jumper conecta el pin INT del W5100 al pin digital 2 de Arduino.
+Este shield se coloca directamente sobre el Arduino, y dispone de unos conectores que permiten a su vez, apilar otras placas encima. Entonces, para utilizar este módulo solo hay que montarlo sobre el Arduino, y conectar el Ethernet Shield a un ordenador, a un switch o a un router utilizando un cable Ethernet standard (CAT5 o CAT6 con conectores RJ45). La conexión al ordenador puede requerir el uso de un cable cruzado (aunque muchos ordenadores actuales, pueden hacer el cruce de forma interna). Al shield se le debe asignar una dirección MAC y una IP. Una dirección MAC es un identificador global único para cada dispositivo en particular, asignar una al azar suele funcionar, pero no se debe utilizar la misma para más de una placa.
+Una dirección IP válida depende de la configuración de la red. Es posible usar DHCP para asignar una IP dinámica a la placa. Opcionalmente se pueden especificar un Gateway de salida la máscara de subred. La última versión de la Ethernet Shield incluye un slot para microSD, que puede ser accedido desde el Arduino, lo que le permite al módulo almacenar datos de interés.
+(ver imagen)
+https://github.com/Rosjipa/weatherApp/blob/master/imagen%203.png
+
+1.3.5.	Sensores
+En este apartado se exponen diferentes tipos de transductores que se utilizan en los instrumentos de medida y se hace especial mención en los tipos de dispositivos que son objeto de este proyecto de monitorización de variables meteorológicas actuales.
+1.3.5.1.	Tipos de sensores
+Un sensor es un dispositivo que detecta o mide manifestaciones de cualidades o fenómenos físicos, químicos o biológicos como por ejemplo la energía, velocidad, aceleración, tamaño, cantidad, etc. Un sensor es un dispositivo que transforma la magnitud que se quiere medir, en otra, que facilita su medida. Pueden ser de indicación directa (termómetro de mercurio) o pueden estar conectados a un indicador (posiblemente a través de un convertidor analógico a digital, un ordenador y un display) de modo que los valores medidos puedan ser leídos por un humano y/o almacenados en formato digital.
+La medición de temperatura y humedad es un aspecto muy utilizado en la industria en general, así como en la vida diaria de las personas, las aplicaciones electrónicas no se quedan atrás en la medición de esta variable, debido a que la implementación de sistemas electrónicos hace los procesos más eficientes y baratos.
+El gran auge de la electrónica en la industria ha llevado al desarrollo de una gran cantidad de dispositivos como los sensores de temperatura y humedad los cuales se pueden encontrar desde los más básicos hasta los más complejos y costosos.
+Debido a los requisitos de este proyecto de ahora en adelante nos centraremos en tres tipos de sensores: transductores de temperatura, sensores de humedad relativa y sensores de nivel de agua.
+1.3.5.2.	Sensores de temperatura
+La temperatura es un parámetro termodinámico del estado de un sistema qué caracteriza el calor. Por tanto, el sensor de temperatura es un elemento que posibilitará medir la cantidad de calor que hay en un ambiente determinado.
+Los sensores de temperatura de contacto son el termopar, el RTD (Resistance Temperature Detector), el termistor y los basados en una unión semiconductora (sensores IC).
+El DHT11 es un sensor digital de temperatura y humedad, de bajo costo. Se utiliza un sensor de humedad capacitivo y un termistor para medir el aire circundante, y da una señal digital en el pin de datos (no hay pines de entrada analógica). Es bastante simple de usar, pero requiere sincronización cuidadosa para tomar datos. El único inconveniente de este sensor es que sólo se pueden obtener lecturas una vez cada 2 segundos. La figura muestra el esquema de conexión. Simplemente se conecta el primer pin de la izquierda al Vcc 3-5V, el segundo pin al pin de entrada de datos (En este caso, el pin 2 del Arduino) y el pin del extremo derecho a tierra.
+
+1.3.5.3.	Características sensor de temperatura DHT11.
+(ver imagen)
+https://github.com/Rosjipa/weatherApp/blob/master/imagen%204.PNG
+Se omite el pin 3, pues no se utiliza. Además, se coloca una resistencia pull up de 10K entre VCC y el pin de datos.
+https://github.com/Rosjipa/weatherApp/blob/master/imagen%205.png
+1.3.5.4.	Sensores de humedad relativa
+La humedad relativa es la relación entre la cantidad de vapor de agua contenido en el aire y la máxima cantidad que puede contener. Cuanto mayor es la temperatura, mayor es la capacidad del aire para absorber vapor de agua, por lo que esta capacidad depende directamente de la temperatura del aire. La humedad relativa se expresa en porcentaje, así, cuando la humedad relativa llega al 100% significa que el aire está saturado de agua.
+
+
+1.4.	METODOLOGIA DE DISEÑO.
+1.4.1.	Definición de la arquitectura principal del sistema.
+Debido a la practicidad, modularidad y amplia bibliografía disponible para los dispositivos de la familia Arduino, esta es la tecnología elegida para construir el instrumento es decir la estación meteorológica. La complejidad del sistema y la cantidad de sensores requieren una gran cantidad de memoria, tanto de almacenamiento de código como de RAM operativa, por este motivo, se ha elegido el módulo Arduino Uno.
+Como la placa principal del sistema. Este se encargará de la lectura de los sensores, el funcionamiento y cualquier otra función necesaria para la operación del instrumento.
+1.4.2.	Elección de sensores.
+Para los parámetros a medir que se han planteado, se han elegido los siguientes sensores, teniendo en cuenta la disponibilidad de los mismos a través de diferentes distribuidores, así como la disponibilidad de librerías y/o drivers para su implementación. Estos sensores ya vienen calibrados de fábrica y generan señales digitales para facilitar su lectura a través de unm micro controlador, son:
+	DHT11: Para obtener datos de humedad y temperatura.
+
+	Fotoresistor: Para medir la luminosidad.
+1.4.3.	Otros dispositivos.
+1.4.4.	El sistema utiliza otros dispositivos de apoyo para poder cumplir con todas sus funcionalidades:
+	Modulo Ethernet Shield: Provee la capacidad al sistema de operar como un servidor web, además incluye el modulo para poder conectar una memoria microSD para respaldo de datos.
+La tabla muestra un resumen de los elementos con los que se implementará el sistema, junto a sus principales características
+(ver imagen)
+https://github.com/Rosjipa/weatherApp/blob/master/imagen%206.PNG
+
+1.4.5.	Herramientas de desarrollo.
+Para desarrollar el código se ha utilizado el entorno de compilación oficial del proyecto Arduino.
+Este software tiene acceso al puerto serial principal de la placa que se encuentre conectada a la computadora, lo que permite facilitar el proceso de debugging y llevar un control sobre el flujo del programa.
+También facilita la carga de códigos en las placas, utilizando el puerto USB para dicha función.
+Los programas (O sketches, en el argot utilizado por esta comunidad de desarrolladores) se componen de dos secciones principales:
+	Setup, en el que comúnmente se inicializan los objetos y cualquier otro procedimiento necesario para el desempeño del programa, y es la primera función que se ejecuta cuando se inicia el flujo del programa.
+
+	Loop, que contiene la sección de código que se ejecutara continuamente hasta que el micro controlador sea reiniciado. 
+Queda a discreción del programador si es necesario añadir otras funciones, pero estas 2 siempre deben incluirse en un sketch para dispositivos arduino.
+1.4.6.	Comunicación con periféricos
+La mayoría de los dispositivos del instrumento utilizan algún protocolo de comunicación con el Arduino Uno, en lugar de conectarse y ser accesados directamente. Para realizar estos procesos, se utilizan las siguientes librerías:
+Librería spi.h.
+Para utilizar el bus SPI.
+#include <SPI.h>
+Después de la inclusión de la librería, las conexiones del bus se asignan automáticamente a los pines del Arduino Uno, el Shield Ethernet accede a estos pines a través del conector ICSP. 
+Bus serial
+No es necesario incluir ninguna librería extra, pero debe inicializarse dentro del setup, especificando el número del puerto y la velocidad a la que trabajará.
+Serial.begin(9600); 
+1.4.7.	Sensores.
+El uso de las respectivas librerías facilita el proceso de obtención de datos en los dispositivos de salida digital. Para poder utilizar los dispositivos, primero se deben declarar las librerías al inicio del fichero.
+#include "DHT.h";
+Luego hay que crear el objeto con el que se trabajaran las variables de cada dispositivo:
+#define DHTTYPE DHT11
+#define DHTPIN 2
+DHT dht(DHTPIN, DHTTYPE);
+En la parte del setup, estos objetos deben inicializarse:
+dht.begin();
+Finalmente, en el loop principal, basta con acceder a las funciones predefinidas de la librería para obtener los datos:
+t = dht.readTemperature();
+h = dht.readHumidity();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CONCLUSIONES
+El Hardware libre es una opción viable para construir instrumentos de naturaleza compleja, mediante la implementación de módulos individuales prefabricados ha sido posible construir una estación meteorológica, capaz de obtener y registrar los parámetros más esenciales en este tipo de dispositivos: Temperatura, Humedad Relativa y Luminosidad.
+El instrumento cuenta con un servidor que muestra los datos a través de un navegador de Internet, además la estación meteorológica también es capaz de enviar información a través de la red Internet, hacia el servidor externo que soporte la interacción con este tipo de dispositivos y cuente con el protocolo necesario para manejar los datos transmitidos. Específicamente, el instrumento envía los parámetros medidos hacia el sitio web climaunajma.esy.es.
+Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos, ya que continuamente aparecen nuevas opciones disponibles. Más aun, fabricantes y desarrolladores siempre buscan mantener la compatibilidad de los diferentes dispositivos, lo que minimizaría cualquier problema a la hora de planear una actualización del sistema.
+
+
+
