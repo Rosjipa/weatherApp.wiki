@@ -41,6 +41,7 @@ Dentro de la gama de placas de Arduino, la versión UNO es la placa más vendida
 Su nombre hace referencia a la coincidencia de haber sido lanzada simultáneamente con la versión 1.0 del IDE de programación.
 (ver imagen)
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%201.png 
+
 Elementos de la placa Arduino Uno:
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%202.png
 ### 1.3.4.	Ethernet Shield
