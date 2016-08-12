@@ -165,9 +165,10 @@ Es posible mejorar o cambiar el micro controlador, sensores y otros dispositivos
 
 ### Generalidades del Proyecto:
 **Integrantes:
-*Jimenez Palomino, Rosmery Correo Electrónico: rosjipa2013@gmail.com
-*Vargas Ochoa, José Luis Correo Electrónico: josvarg2014@gmail.com
-*Ccasa Lazo, Yesica Correo Electrónico: yesicamariluz05@gmail.com
+
+* Jimenez Palomino, Rosmery Correo Electrónico: rosjipa2013@gmail.com
+* Vargas Ochoa, José Luis Correo Electrónico: josvarg2014@gmail.com
+* Ccasa Lazo, Yesica Correo Electrónico: yesicamariluz05@gmail.com
 
 
 
