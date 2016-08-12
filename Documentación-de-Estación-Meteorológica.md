@@ -7,19 +7,20 @@ La implementación de una estación meteorológica se implementará con equipos 
 ## 1.1.	OBJETIVOS.
 ### 1.1.1.	Objetivo general.
 Diseñar una aplicación móvil y web de estación meteorológica con el fin de obtener una completa medición de las principales variables ambientales (temperatura, humedad y Luminosidad), aplicando el uso de la plataforma de Arduino.
+
 ### 1.1.2.	Objetivos específicos.
 	Construir una estación meteorológica utilizando una plataforma de hardware libre con lenguaje de programación de           libre distribución que permita recoger las señales de los sensores.
 
-	Guardar un registro de las medidas por los sensores en una base de datos, para análisis posteriores.
+* Guardar un registro de las medidas por los sensores en una base de datos, para análisis posteriores.
+* Implementar una aplicación móvil y web que facilite el acceso a los datos de la estación meteorológica.
 
-	Implementar una aplicación móvil y web que facilite el acceso a los datos de la estación meteorológica.
 ## 1.2.	Descripción del Proyecto.
 La Estación Meteorológica cuenta con una serie de sensores que miden las distintas variables meteorológicas y los instrumentos que se usarán medirán las siguientes variables:
-	Temperatura.
+* Temperatura.
 
-	Humedad relativa.
+* Humedad relativa.
 
-	Luminosidad.
+* Luminosidad.
 El Arduino Uno servirá como el controlador que hará las lecturas de todos los sensores y se enviarán estos datos vía Ethernet shield al servidor Hostinger.
 Estos datos son almacenados en una base de datos MySql y mostrados en una página web. Desde cualquier dispositivo (PC, Tablet, celulares) se podrá acceder a la interfaz web de la estación.
 Las lecturas de los sensores meteorológicos son mostradas en la página web o en la aplicación móvil en donde tendrá también la opción de mostrar gráficos  por día, mes, año. Estos datos pueden ser descargados en formato pdf.
