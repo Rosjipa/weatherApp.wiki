@@ -4,23 +4,11 @@ El comportamiento del clima ha sido un tema muy primordial desde sus inicios par
 Con todos estos datos almacenados en una base de datos y su debido estudio se podrá generar o visualizar los datos en el celular o en la web que ayudaran a guiar al usuario de una manera correcta para saber qué tipos de prendas de vestir usar y que bebidas tomar de acuerdo al clima actual y así el usuario pueda estar prevenido o preparado.
 La implementación de una estación meteorológica se implementará con equipos adecuados.
 
-
-
-
-
-
-
-
-
-
-
-
-
 1.1.	OBJETIVOS.
 1.1.1.	Objetivo general.
 Diseñar una aplicación móvil y web de estación meteorológica con el fin de obtener una completa medición de las principales variables ambientales (temperatura, humedad y Luminosidad), aplicando el uso de la plataforma de Arduino.
 1.1.2.	Objetivos específicos.
-	Construir una estación meteorológica utilizando una plataforma de hardware libre con lenguaje de programación de libre distribución que permita recoger las señales de los sensores.
+	Construir una estación meteorológica utilizando una plataforma de hardware libre con lenguaje de programación de           libre distribución que permita recoger las señales de los sensores.
 
 	Guardar un registro de las medidas por los sensores en una base de datos, para análisis posteriores.
 
