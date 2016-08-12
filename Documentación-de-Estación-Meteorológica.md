@@ -102,23 +102,23 @@ Para los parámetros a medir que se han planteado, se han elegido los siguientes
 * DHT11: Para obtener datos de humedad y temperatura.
 * Fotoresistor: Para medir la luminosidad.
 
-## 1.4.3.	Otros dispositivos.
-1.4.4.	El sistema utiliza otros dispositivos de apoyo para poder cumplir con todas sus funcionalidades:
-	Modulo Ethernet Shield: Provee la capacidad al sistema de operar como un servidor web, además incluye el modulo para poder conectar una memoria microSD para respaldo de datos.
+### 1.4.3.	Otros dispositivos.
+El sistema utiliza otros dispositivos de apoyo para poder cumplir con todas sus funcionalidades:
+* Modulo Ethernet Shield: Provee la capacidad al sistema de operar como un servidor web, además incluye el modulo para poder conectar una memoria microSD para respaldo de datos.
 La tabla muestra un resumen de los elementos con los que se implementará el sistema, junto a sus principales características
 (ver imagen)
 https://github.com/Rosjipa/weatherApp/blob/master/imagen%206.PNG
 
-1.4.5.	Herramientas de desarrollo.
+### 1.4.4.	Herramientas de desarrollo.
 Para desarrollar el código se ha utilizado el entorno de compilación oficial del proyecto Arduino.
 Este software tiene acceso al puerto serial principal de la placa que se encuentre conectada a la computadora, lo que permite facilitar el proceso de debugging y llevar un control sobre el flujo del programa.
 También facilita la carga de códigos en las placas, utilizando el puerto USB para dicha función.
 Los programas (O sketches, en el argot utilizado por esta comunidad de desarrolladores) se componen de dos secciones principales:
-	Setup, en el que comúnmente se inicializan los objetos y cualquier otro procedimiento necesario para el desempeño del programa, y es la primera función que se ejecuta cuando se inicia el flujo del programa.
-
-	Loop, que contiene la sección de código que se ejecutara continuamente hasta que el micro controlador sea reiniciado. 
+* Setup, en el que comúnmente se inicializan los objetos y cualquier otro procedimiento necesario para el desempeño del programa, y es la primera función que se ejecuta cuando se inicia el flujo del programa.
+* Loop, que contiene la sección de código que se ejecutara continuamente hasta que el micro controlador sea reiniciado. 
 Queda a discreción del programador si es necesario añadir otras funciones, pero estas 2 siempre deben incluirse en un sketch para dispositivos arduino.
-1.4.6.	Comunicación con periféricos
+
+### 1.4.5.	Comunicación con periféricos
 La mayoría de los dispositivos del instrumento utilizan algún protocolo de comunicación con el Arduino Uno, en lugar de conectarse y ser accesados directamente. Para realizar estos procesos, se utilizan las siguientes librerías:
 Librería spi.h.
 Para utilizar el bus SPI.
@@ -127,7 +127,7 @@ Después de la inclusión de la librería, las conexiones del bus se asignan aut
 Bus serial
 No es necesario incluir ninguna librería extra, pero debe inicializarse dentro del setup, especificando el número del puerto y la velocidad a la que trabajará.
 Serial.begin(9600); 
-1.4.7.	Sensores.
+### 1.4.6.	Sensores.
 El uso de las respectivas librerías facilita el proceso de obtención de datos en los dispositivos de salida digital. Para poder utilizar los dispositivos, primero se deben declarar las librerías al inicio del fichero.
 #include "DHT.h";
 Luego hay que crear el objeto con el que se trabajaran las variables de cada dispositivo:
@@ -140,7 +140,7 @@ Finalmente, en el loop principal, basta con acceder a las funciones predefinidas
 t = dht.readTemperature();
 h = dht.readHumidity();
 
-### CONCLUSIONES
+## CONCLUSIONES
 
 El Hardware libre es una opción viable para construir instrumentos de naturaleza compleja, mediante la implementación de módulos individuales prefabricados ha sido posible construir una estación meteorológica, capaz de obtener y registrar los parámetros más esenciales en este tipo de dispositivos: Temperatura, Humedad Relativa y Luminosidad.
 El instrumento cuenta con un servidor que muestra los datos a través de un navegador de Internet, además la estación meteorológica también es capaz de enviar información a través de la red Internet, hacia el servidor externo que soporte la interacción con este tipo de dispositivos y cuente con el protocolo necesario para manejar los datos transmitidos. Específicamente, el instrumento envía los parámetros medidos hacia el sitio web climaunajma.esy.es.
